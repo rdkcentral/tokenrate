@@ -23,7 +23,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xmidt-org/tokenrate"
+	"github.com/rdkcentral/tokenrate"
 )
 
 // identity is what credential validation establishes about a request.

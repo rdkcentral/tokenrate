@@ -15,7 +15,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/xmidt-org/tokenrate"
+	"github.com/rdkcentral/tokenrate"
 )
 
 func main() {

@@ -7,11 +7,15 @@ SPDX-License-Identifier: Apache-2.0
 
 A library that rate limits Callers using the Rate Capabilities in their Tokens.
 
-[![Build Status](https://github.com/xmidt-org/tokenrate/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/tokenrate/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/tokenrate/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/tokenrate?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/tokenrate/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/tokenrate.svg)](https://github.com/xmidt-org/tokenrate/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/tokenrate)](https://pkg.go.dev/github.com/xmidt-org/tokenrate)
+[![Build Status](https://github.com/rdkcentral/tokenrate/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/tokenrate/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/tokenrate/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/tokenrate.svg)](https://github.com/rdkcentral/tokenrate/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/tokenrate)](https://pkg.go.dev/github.com/rdkcentral/tokenrate)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/tokenrate](https://github.com/xmidt-org/tokenrate).
+> The Go module path is now `github.com/rdkcentral/tokenrate`. To migrate, change
+> imports of `github.com/xmidt-org/tokenrate` to `github.com/rdkcentral/tokenrate`.
 
 ## Summary
 
@@ -30,7 +34,7 @@ the decision it gets back.
 ## Install
 
 ```sh
-go get github.com/xmidt-org/tokenrate
+go get github.com/rdkcentral/tokenrate
 ```
 
 ## Usage
@@ -95,7 +99,7 @@ tokenrate.WithResolver(func(ctx context.Context, principal string, provided []to
 ```
 
 See the
-[examples](https://pkg.go.dev/github.com/xmidt-org/tokenrate#pkg-examples)
+[examples](https://pkg.go.dev/github.com/rdkcentral/tokenrate#pkg-examples)
 for all three.
 
 ## Try it

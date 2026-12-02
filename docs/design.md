@@ -12,7 +12,7 @@ SPDX-License-Identifier: Apache-2.0
 > [ADR 0003](adr/0003-resolver-decides-policy.md) and
 > [ADR 0004](adr/0004-no-cap-on-callers.md).
 
-tokenrate is a standalone Go library (`github.com/xmidt-org/tokenrate`)
+tokenrate is a standalone Go library (`github.com/rdkcentral/tokenrate`)
 that limits how fast each Caller may make requests. Both **who** is limited
 (the Token's principal) and **how fast** (its Rate Capabilities) come from
 the Token, but tokenrate never sees the Token itself. The service passes in

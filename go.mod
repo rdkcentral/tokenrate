@@ -1,4 +1,4 @@
-module github.com/xmidt-org/tokenrate
+module github.com/rdkcentral/tokenrate
 
 go 1.25
 
