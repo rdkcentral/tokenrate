@@ -1,7 +1,7 @@
 version = 1
 SPDX-PackageName = "tokenrate"
 SPDX-PackageSupplier = "Comcast Cable Communications Management, LLC"
-SPDX-PackageDownloadLocation = "https://github.com/xmidt-org/tokenrate"
+SPDX-PackageDownloadLocation = "https://github.com/rdkcentral/tokenrate"
 
 [[annotations]]
 path = "AUTHORS"
@@ -57,8 +57,3 @@ precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Comcast Cable Communications Management, LLC"
 SPDX-License-Identifier = "Apache-2.0"
 
-[[annotations]]
-path = ".whitesource"
-precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Comcast Cable Communications Management, LLC"
-SPDX-License-Identifier = "Apache-2.0"

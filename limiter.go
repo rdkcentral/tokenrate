@@ -26,7 +26,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/xmidt-org/tokenrate/internal/gcra"
+	"github.com/rdkcentral/tokenrate/internal/gcra"
 )
 
 const (

@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xmidt-org/tokenrate"
+	"github.com/rdkcentral/tokenrate"
 )
 
 // A service's authentication middleware normally leaves the Token in the
